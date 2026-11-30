@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>主题色预览</title>
+    <script type="module" crossorigin src="./index-Cqlf-W7g.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-CUhhxRvo.css">
+  </head>
+  <body>
+    <main class="workspace">
+      <header class="masthead">
+        <div>
+          <h1>主题色预览</h1>
+          <p id="context">飞书多维表格</p>
+        </div>
+        <button class="action" type="button" id="refresh" disabled>刷新</button>
+      </header>
+      <section class="selection" aria-labelledby="detail-heading">
+        <h2 id="detail-heading">所选记录</h2>
+        <div id="selected"><p class="hint">正在连接多维表格…</p></div>
+      </section>
+      <section class="records" aria-labelledby="list-heading">
+        <div class="list-top">
+          <h2 id="list-heading">视图配色</h2>
+          <nav id="pages" aria-label="记录分页" hidden>
+            <button class="action" type="button" id="previous" aria-label="上一页">‹</button>
+            <span id="page-label"></span>
+            <button class="action" type="button" id="next" aria-label="下一页">›</button>
+          </nav>
+        </div>
+        <div class="list-scroll" id="records" tabindex="0" aria-label="当前视图的主题色"></div>
+      </section>
+      <p class="notice" id="notice" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>
